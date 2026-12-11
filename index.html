@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Izadora Pypcak | Psicóloga em Londrina</title>
+<meta name="description" content="Psicóloga clínica em Londrina/PR. Terapia Cognitivo-Comportamental (TCC) para jovens adultos, adultos e pessoas idosas. Presencial em Londrina e online. CRP 08/48304.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{--creme:#F7F3EA;--creme2:#EFE7D8;--tinta:#2E3325;--oliva:#5F6B4C;--oliva2:#7A8663;--terra:#C47A3A;--linha:#E2D9C6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;font-weight:600}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-block;background:var(--oliva);color:#fff;font-weight:700;padding:14px 26px;border-radius:999px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(95,107,76,.3)}
+.btn.claro{background:#fff;color:var(--oliva)}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--terra)}
+header{position:sticky;top:0;background:rgba(247,243,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha);z-index:50}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.05rem;white-space:normal}
+.brand .mono{width:42px;height:42px;border-radius:12px;background:var(--oliva);color:var(--creme);display:flex;align-items:center;justify-content:center;font-size:.95rem;flex:none}
+nav{display:flex;gap:22px;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--oliva)}
+.menu-btn{display:none;background:none;border:1px solid var(--linha);border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#E7E4D2,transparent),var(--creme);padding:64px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--oliva)}
+.lead{font-size:1.12rem;color:#555B47;max-width:34rem}
+.provas{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.provas span{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:700}
+.hero-foto{position:relative;max-width:440px;margin:0 auto;width:100%}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--oliva2),var(--oliva))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;border:2px solid var(--terra);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 24px 34px rgba(0,0,0,.28))}
+.faixa{background:var(--oliva);color:var(--creme);padding:34px 0}
+.faixa .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.faixa p{font-family:'Fraunces',Georgia,serif;font-size:1.35rem;line-height:1.35}
+section{padding:72px 0}
+.sec-head{max-width:42rem;margin-bottom:38px}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 12px}
+.sec-head p{color:#555B47}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(46,51,37,.1)}
+.card h3{font-size:1.2rem;margin-bottom:10px;color:var(--oliva)}
+.areas{border-top:1px solid var(--linha)}
+.area{display:grid;grid-template-columns:64px 1fr 1.2fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--linha);align-items:baseline}
+.area .num{font-family:'Fraunces',Georgia,serif;color:var(--terra);font-size:1.1rem}
+.area h3{font-size:1.3rem}
+.area p{color:#555B47}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.passo{background:var(--creme2);border-radius:20px;padding:28px}
+.passo b{display:block;font-family:'Fraunces',Georgia,serif;font-size:1.15rem;color:var(--oliva);margin-bottom:8px}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.sobre-foto{border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 24px 44px rgba(46,51,37,.18)}
+.sobre-foto img{display:block;width:100%;height:auto}
+.check{list-style:none;margin:22px 0;display:grid;gap:12px}
+.check li{padding-left:30px;position:relative;font-weight:600}
+.check li::before{content:"✓";position:absolute;left:0;color:var(--oliva);font-weight:800}
+.dif{background:var(--oliva);color:var(--creme)}
+.dif .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:var(--creme)}
+.dif .card h3{color:#F0C48F}
+.cta{text-align:center}
+.cta h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:14px}
+.cta p{color:#555B47;max-width:36rem;margin:0 auto 28px}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:.92rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 15px;border:1px solid var(--linha);border-radius:12px;background:#fff;width:100%}
+textarea{min-height:110px;resize:vertical}
+button.btn{border:none;cursor:pointer;font:inherit}
+.info{display:grid;gap:16px;align-content:start}
+.info div{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:20px}
+.info b{display:block;color:var(--oliva);margin-bottom:4px}
+footer{background:#39412D;color:#E4E7D8;padding:40px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.flutua{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.25);z-index:60}
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:860px){
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;padding:18px 22px;border-bottom:1px solid var(--linha)}
+ nav.aberto{display:flex}
+ .menu-btn{display:block}
+ .hero-grid,.sobre-grid,.contato-grid,.faixa .wrap{grid-template-columns:1fr}
+ .cards,.passos{grid-template-columns:1fr}
+ .area{grid-template-columns:44px 1fr}
+ .area p{grid-column:2}
+ section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#"><span class="mono">IP</span><span>Dra. Izadora Pypcak</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+  <nav id="nav">
+   <a href="#atendimento">Atendimento</a>
+   <a href="#sobre">Sobre</a>
+   <a href="#contato">Contato</a>
+   <a href="https://wa.me/5543984472014?text=Ol%C3%A1%2C%20Dra.%20Izadora!%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20mais%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div class="reveal">
+   <p class="eyebrow">Psicologia clínica em Londrina/PR</p>
+   <h1>Um espaço seguro para você ser quem é, <em>no seu tempo</em>.</h1>
+   <p class="lead">Psicoterapia fundamentada na Terapia Cognitivo-Comportamental (TCC), com escuta, acolhimento e construção conjunta, presencial em Londrina ou online onde você estiver.</p>
+   <div class="provas">
+    <span>CRP 08/48304</span>
+    <span>TCC</span>
+    <span>Jovens adultos, adultos e pessoas idosas</span>
+    <span>Presencial em Londrina e online</span>
+   </div>
+   <a class="btn" href="https://wa.me/5543984472014?text=Ol%C3%A1%2C%20Dra.%20Izadora!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20uma%20conversa.">Conversar no WhatsApp</a>
+  </div>
+  <div class="hero-foto reveal">
+   <div class="arco" aria-hidden="true"></div>
+   <div class="anel" aria-hidden="true"></div>
+   <img src="foto-recortada.svg" alt="Dra. Izadora Pypcak, psicóloga em Londrina" width="720" height="960">
+  </div>
+ </div>
+</section>
+
+<div class="faixa">
+ <div class="wrap reveal">
+  <p>Enxergo a psicoterapia como um processo de escuta, acolhimento e construção conjunta, sustentado pela ciência e guiado pela ética.</p>
+  <div><a class="btn claro" href="https://wa.me/5543984472014?text=Ol%C3%A1%2C%20Dra.%20Izadora!%20Quero%20conversar%20sobre%20come%C3%A7ar%20a%20terapia.">Começar a conversa</a></div>
+ </div>
+</div>
+
+<section id="atendimento">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow">Atendimento</p>
+   <h2>Como a Dra. Izadora pode ajudar você</h2>
+   <p>Um olhar com cuidado e mais atenção para a forma como seus pensamentos, emoções e comportamentos se conectam no seu dia a dia.</p>
+  </div>
+  <div class="areas reveal-grupo">
+   <div class="area"><span class="num">01</span><h3>Terapia Cognitivo-Comportamental</h3><p>Abordagem que fundamenta o trabalho da Dra. Izadora, para construir caminhos mais conscientes, leves e possíveis para lidar com o que você está vivendo e sentindo.</p></div>
+   <div class="area"><span class="num">02</span><h3>Jovens adultos</h3><p>Acompanhamento para quem está construindo a vida adulta, com suas escolhas, pressões e descobertas.</p></div>
+   <div class="area"><span class="num">03</span><h3>Adultos</h3><p>Espaço de escuta e cuidado para as demandas da rotina, das relações e de você mesmo.</p></div>
+   <div class="area"><span class="num">04</span><h3>Pessoas idosas</h3><p>Cuidado com respeito à história de cada pessoa, no tempo e no ritmo de quem busca ajuda.</p></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow">Como funciona</p>
+   <h2>Começar é simples</h2>
+  </div>
+  <div class="passos reveal-grupo">
+   <div class="passo"><b>1. Você chama no WhatsApp</b><p>Conte brevemente o que procura e tire suas dúvidas sobre o atendimento.</p></div>
+   <div class="passo"><b>2. Vocês combinam o formato</b><p>Presencial em Londrina ou online, no horário que funciona para a sua rotina.</p></div>
+   <div class="passo"><b>3. Primeira conversa</b><p>Um primeiro encontro para conhecer sua história e definir juntos os próximos passos.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="sobre" style="background:#fff">
+ <div class="wrap sobre-grid">
+  <div class="sobre-foto reveal">
+   <img src="foto-izadora.svg" alt="Dra. Izadora Pypcak" width="720" height="960">
+  </div>
+  <div class="reveal">
+   <p class="eyebrow">Sobre</p>
+   <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 14px">Olá, sou a Izadora Pypcak</h2>
+   <p>Mas pode me chamar de Iza. Sou psicóloga clínica, graduada pela Universidade Positivo, e realizo atendimentos para jovens adultos, adultos e pessoas idosas, presencial em Londrina ou online onde você estiver. Acredito na importância do vínculo, em um espaço seguro, sem julgamentos, onde você possa ser quem é, no seu tempo, com escuta, cuidado e compromisso com o seu processo.</p>
+   <ul class="check">
+    <li>CRP 08/48304</li>
+    <li>Psicóloga clínica, TCC</li>
+    <li>Graduada pela Universidade Positivo</li>
+    <li>Jovens adultos, adultos e pessoas idosas</li>
+    <li>Presencial em Londrina/PR e online</li>
+   </ul>
+   <a class="btn" href="https://wa.me/5543984472014?text=Ol%C3%A1%2C%20Dra.%20Izadora!%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20mais%20sobre%20o%20atendimento.">Falar com a Dra. Izadora</a>
+  </div>
+ </div>
+</section>
+
+<section class="dif">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow" style="color:#F0C48F">Diferenciais</p>
+   <h2>Ciência, ética e acolhimento</h2>
+  </div>
+  <div class="cards reveal-grupo">
+   <article class="card"><h3>Vínculo e espaço seguro</h3><p>Um lugar sem julgamentos, onde você pode ser quem é, no seu tempo.</p></article>
+   <article class="card"><h3>Construção conjunta</h3><p>Caminhos mais conscientes, leves e possíveis, construídos junto com você.</p></article>
+   <article class="card"><h3>Presencial ou online</h3><p>Em Londrina ou online onde você estiver, no formato que cabe na sua rotina.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap reveal">
+  <h2>Se fizer sentido para você, vai ser um prazer caminhar ao seu lado</h2>
+  <p>Chame no WhatsApp, conte o que você procura e combine o melhor horário para a primeira conversa.</p>
+  <a class="btn" href="https://wa.me/5543984472014?text=Ol%C3%A1%2C%20Dra.%20Izadora!%20Quero%20agendar%20uma%20conversa.">Agendar pelo WhatsApp</a>
+ </div>
+</section>
+
+<section id="contato" style="background:#fff;padding-top:64px">
+ <div class="wrap contato-grid">
+  <div class="reveal">
+   <p class="eyebrow">Contato</p>
+   <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 14px">Envie sua mensagem</h2>
+   <p style="color:#555B47;margin-bottom:24px">Preencha os campos e a mensagem chega organizada no WhatsApp da Dra. Izadora.</p>
+   <form id="formContato">
+    <label>Seu nome<input name="nome" required placeholder="Como posso te chamar?"></label>
+    <label>Atendimento para
+     <select name="assunto">
+      <option>Jovem adulto</option>
+      <option>Adulto</option>
+      <option>Pessoa idosa</option>
+      <option>Quero tirar uma dúvida</option>
+     </select>
+    </label>
+    <label>Formato
+     <select name="formato">
+      <option>Presencial em Londrina</option>
+      <option>Online</option>
+      <option>Ainda não sei</option>
+     </select>
+    </label>
+    <label>Mensagem<textarea name="mensagem" placeholder="Conte brevemente o que você procura"></textarea></label>
+    <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+   </form>
+  </div>
+  <div class="info reveal">
+   <div><b>WhatsApp</b><a href="https://wa.me/5543984472014">(43) 98447-2014</a></div>
+   <div><b>Instagram</b><a href="https://www.instagram.com/psi.izadorapypcak/">@psi.izadorapypcak</a></div>
+   <div><b>E-mail</b><a href="mailto:izadorapypcak19@gmail.com">izadorapypcak19@gmail.com</a></div>
+   <div><b>Atendimento</b>Presencial em Londrina/PR e online</div>
+   <div><b>Registro profissional</b>CRP 08/48304</div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>Dra. Izadora Pypcak dos Santos · Psicóloga clínica · CRP 08/48304 · Londrina/PR</span>
+  <span>Desenvolvido por Lume Sites</span>
+ </div>
+</footer>
+
+<a class="flutua" href="https://wa.me/5543984472014?text=Ol%C3%A1%2C%20Dra.%20Izadora!%20Vim%20pelo%20seu%20site.">WhatsApp</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+ document.getElementById('nav').classList.toggle('aberto');
+});
+document.getElementById('formContato').addEventListener('submit',function(e){
+ e.preventDefault();
+ var f=new FormData(e.target);
+ var texto='Olá, Dra. Izadora! Meu nome é '+f.get('nome')+'. Atendimento para: '+f.get('assunto')+'. Formato: '+f.get('formato')+'. '+(f.get('mensagem')||'');
+ window.open('https://wa.me/5543984472014?text='+encodeURIComponent(texto),'_blank');
+});
+(function(){
+ var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+ if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  alvos.forEach(function(el){el.classList.add('visivel')});return;
+ }
+ var io=new IntersectionObserver(function(entradas){
+  entradas.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target)}});
+ },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+ alvos.forEach(function(el){io.observe(el)});
+ setTimeout(function(){alvos.forEach(function(el){el.classList.add('visivel')})},3500);
+})();
+</script>
+</body>
+</html>
